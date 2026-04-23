@@ -1,5 +1,5 @@
 
-  https://superprofile.bio/ch/v/71807d21-ba28-415d-9a4a-d1427034e1e9
+  
 Containerized Fullstack App
 
 This project demonstrates a basic fullstack application using multi-container architecture with:
